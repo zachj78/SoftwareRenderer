@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\e2dff32327129ac27e88418753df9da0\sdl-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\62832bb55e9d867e8f50c7b67ca36077\sdl-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\dd76a8f65664f6e78af0f608c262462d\sdl-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\zachj\Desktop\SoftwareRenderer\build\_deps\sdl-subbuild\CMakeFiles\sdl-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EB43AAB8-EB5C-3932-B8F8-147DF83A723F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

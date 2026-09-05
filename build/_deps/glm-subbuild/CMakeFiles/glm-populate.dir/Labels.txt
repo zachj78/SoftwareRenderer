@@ -1,0 +1,14 @@
+# Target labels
+ glm-populate
+# Source files and their labels
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/glm-populate
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/83ee6ae4328726ce4f630d3e41143be6/glm-populate.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/b0e9596fc3c3920eb4f02b9b9b486729/glm-populate-complete.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-build.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-configure.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-download.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-install.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-mkdir.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-patch.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-test.rule
+C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-subbuild/CMakeFiles/7d901e9a9eaa4dbe8933fb01edd40206/glm-populate-update.rule

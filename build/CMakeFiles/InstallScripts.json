@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/zachj/Desktop/SoftwareRenderer/build/cmake_install.cmake",
+		"C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/sdl-build/cmake_install.cmake",
+		"C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/zachj/Desktop/SoftwareRenderer/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
