@@ -19,27 +19,36 @@ public:
 	Renderer() {
 		rasterizer.init(windowManager.getWidth(), windowManager.getHeight());
 		rasterizer.addDraw(rendering_structs::GeometryBuffer::buildPrimitive(
-			rendering_structs::GeometryBuffer::PrimitiveType::Cube
+			rendering_structs::GeometryBuffer::PrimitiveType::Triangle
 		));
 	};
 
-	void render(profiling::Profiler& profiler) {
+	void render(profiling::Profiler& profiler, profiling::chromium_trace::Profiler& trace_profiler) {
 		uint32_t frameCount = 0; 
 
 
 		while (running) {
 			// Modifies internal rasterizer image, will compile to SDL_Texture to be displayed
-			profiler.begin("Rasterizer::draw()");
-			rasterizer.draw(frameCount, profiler);
-			profiler.end();
 
-			profiler.begin("WindowManager::RenderLoop()");
-			running = windowManager.renderLoop(rasterizer.framebufferData());			
-			profiler.end();
+			{
+				PROFILE_SCOPE_TEXT(profiler, "Rasterizer::draw");
+				PROFILE_SCOPE(trace_profiler, "Rasterizer::draw");
+
+				rasterizer.draw(frameCount, profiler, trace_profiler);
+			}
+
+			{
+				PROFILE_SCOPE_TEXT(profiler, "WindowManager::renderLoop");
+				PROFILE_SCOPE(trace_profiler, "WindowManager::renderLoop");
+
+				running = windowManager.renderLoop(rasterizer.framebufferData());
+			}
 
 			frameCount++;
 
-			profiler.log();
+			//#if USE_TEXT_PROFILER
+			//	profiler.log();
+			//#endif
 		}
 	}
 
@@ -62,10 +71,11 @@ public:
 	App() = default;
 
 	void run() {
-		renderer.render(profiler);
+		renderer.render(profiler, trace_profiler);
 	}
 
 private:
 	Renderer renderer;
 	profiling::Profiler profiler;
+	profiling::chromium_trace::Profiler trace_profiler;
 };
