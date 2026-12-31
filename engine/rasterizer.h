@@ -442,7 +442,7 @@ public:
 		uint64_t framebufferWriteCount = 0;
 	};
 
-	// Adds a geometry buffer to the 
+	// Adds a geometry buffer to the drawList
 	void addDraw(
 		rendering_structs::GeometryBuffer gb,
 		uint32_t textureID = UINT32_MAX, 
@@ -453,7 +453,6 @@ public:
 		drawList.push_back(std::move(gb));
 	};
 
-	// Some logical issue going on here, weird ass output [LEAVE OFF]
 	void draw(uint32_t& frameNum, profiling::Profiler& profiler, profiling::chromium_trace::Profiler& trace_profiler) {
 		DebugCounters dbgCounters = {};
 
